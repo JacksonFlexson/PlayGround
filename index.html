@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#101619" />
+  <title>VIENNA: HOMELESS LIFE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game">
+    <canvas id="scene" aria-label="3D Floridsdorf city game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">V</span><div><strong>VIENNA</strong><small>HOMELESS LIFE · FLORIDSDORF</small></div></div>
+      <div class="clock"><span class="weather-icon">☀</span><div><strong id="time">07:20</strong><small id="weather">MILD · DRY</small></div></div>
+      <button class="icon-btn" id="map-toggle" aria-label="Toggle map">⌖</button>
+    </header>
+    <section class="status-panel">
+      <div class="cash-line"><span class="euro">€</span><strong id="money">3.00</strong><span class="cash-label">CASH</span></div>
+      <div class="stats">
+        <div class="stat"><div class="stat-label"><span>HUNGER</span><b id="hunger-val">78</b></div><div class="meter"><i id="hunger-bar" class="gold" style="width:78%"></i></div></div>
+        <div class="stat"><div class="stat-label"><span>THIRST</span><b id="thirst-val">72</b></div><div class="meter"><i id="thirst-bar" class="blue" style="width:72%"></i></div></div>
+        <div class="stat"><div class="stat-label"><span>ENERGY</span><b id="energy-val">84</b></div><div class="meter"><i id="energy-bar" class="green" style="width:84%"></i></div></div>
+        <div class="stat"><div class="stat-label"><span>HYGIENE</span><b id="hygiene-val">58</b></div><div class="meter"><i id="hygiene-bar" class="violet" style="width:58%"></i></div></div>
+      </div>
+    </section>
+    <div class="location-pill"><span class="live-dot"></span><span id="location">FRANZ-JONAS-PLATZ</span><span class="sep">/</span><span id="district">FLORIDSDORF</span></div>
+    <aside class="objective"><div class="objective-head"><span>DAY 01</span><span class="objective-tag">YOUR FIRST MORNING</span></div><strong id="objective-title">Make it through today</strong><p id="objective-text">You have €3 and an empty stomach. Find something to eat, then look for honest work.</p><div class="objective-progress"><span id="progress-text">0 / 3</span><div><i id="progress-bar"></i></div></div></aside>
+    <div class="toast" id="toast"></div>
+    <div class="prompt" id="prompt"><span class="key">E</span><span id="prompt-text">INTERACT</span></div>
+    <div class="crosshair"><i></i><i></i></div>
+    <div id="map-card" class="map-card hidden"><div class="map-head">FLORIDSDORF <span>AREA MAP</span></div><div class="map-canvas" id="map-canvas"></div><div class="map-legend"><i class="you-dot"></i> YOU <i class="map-pin"></i> PLACES</div></div>
+    <div id="dialogue" class="dialogue hidden"><div class="speaker"><span class="speaker-avatar">F</span><div><strong id="speaker-name">STATION WORKER</strong><small>FLORIDSDORF · WIEN</small></div><button id="dialogue-close" aria-label="Close dialogue">×</button></div><p id="dialogue-text"></p><div id="dialogue-options" class="dialogue-options"></div></div>
+    <div class="controls-hint"><span>WASD</span> MOVE <span>·</span> <span>SHIFT</span> SPRINT <span>·</span> <span>E</span> INTERACT</div>
+    <div class="touch-controls"><div id="joystick" class="joystick"><div class="joy-ring"></div><div id="joy-knob" class="joy-knob"></div></div><button id="sprint-btn" class="touch-btn sprint">RUN</button><button id="action-btn" class="touch-btn action">TAP<br><small>INTERACT</small></button></div>
+    <div id="start-card" class="start-card"><div class="start-kicker">A CITY THAT DOESN'T WAIT</div><h1>One day.<br><em>One more chance.</em></h1><p>Floridsdorf, Vienna. A worn backpack, €3 in your pocket, and a long day ahead.</p><button id="start-btn">STEP INTO THE CITY <span>↗</span></button><div class="start-foot">A SMALL, OPEN SLICE OF VIENNA · DAY 01</div></div>
+    <div id="end-card" class="end-card hidden"><div class="start-kicker">A DIFFERENT TOMORROW</div><h1>You found<br><em>your footing.</em></h1><p id="ending-text">One day at a time, the city starts to open up.</p><button id="continue-btn">KEEP GOING <span>↗</span></button></div>
+    <div class="loading"><span class="loading-mark">V</span><span>SETTING THE SCENE</span></div>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
